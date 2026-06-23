@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Konferensresa till Åre",
+  title: "Åre Conference 2026",
   description:
-    "Landningssida för en konferensresa till Åre med program, praktisk information och anmälan.",
+    "Travel details, schedule, activities and practical information for the yearly conference in Åre.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
@@ -17,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="sv">
+    <html lang="en">
       <body>{children}</body>
     </html>
   );
