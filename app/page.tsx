@@ -83,7 +83,7 @@ const activities = [
   },
   {
     title: "Climbing",
-    text: "Detailed instructions will be confirmed closer to the activity.",
+    text: "The climbing activity is part of Day 1. Detailed instructions will be confirmed closer to the activity.",
   },
   {
     title: "Rafting",
@@ -133,7 +133,14 @@ export default function Home() {
     <main>
       <header className="siteHeader">
         <a className="brand" href="#top" aria-label="Yearly conference in Åre">
-          <span className="brandMark" aria-hidden="true" />
+          <Image
+            className="brandLogo"
+            src="/visiba_symbol_blue.svg"
+            alt=""
+            width={34}
+            height={32}
+            priority
+          />
           <span>Åre Conference</span>
         </a>
         <nav className="navLinks" aria-label="Main navigation">

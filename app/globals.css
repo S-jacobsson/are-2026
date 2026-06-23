@@ -67,15 +67,10 @@ a {
   white-space: nowrap;
 }
 
-.brandMark {
-  background:
-    linear-gradient(135deg, transparent 50%, var(--pine) 51%) bottom left / 22px 22px no-repeat,
-    linear-gradient(45deg, transparent 50%, var(--amber) 51%) bottom right / 20px 20px no-repeat,
-    var(--snow);
-  border: 1px solid rgba(18, 60, 50, 0.3);
-  border-radius: 8px;
-  display: inline-block;
-  height: 34px;
+.brandLogo {
+  display: block;
+  flex: 0 0 auto;
+  height: 32px;
   width: 34px;
 }
 
