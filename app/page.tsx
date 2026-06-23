@@ -14,7 +14,6 @@ const travelToAre = [
 ];
 
 const travelNotes = [
-  "Please arrive at the train station at least 45 minutes before departure.",
   "Platform and carriage numbers will be shared closer to departure.",
   "Sleeping compartments have four people in each compartment.",
   "Each compartment group buys breakfast before the trip. Budget: 450 SEK per compartment.",
@@ -80,11 +79,11 @@ const schedule = [
 const activities = [
   {
     title: "XC Cycling",
-    text: "Samuel is the go-to person for questions. Helmet is included. Bring training clothes, shoes with flat soles and gloves if you prefer them.",
+    text: "The climbing activity is part of Day 1. Bring training clothes, shoes with flat soles and gloves if you prefer them.",
   },
   {
     title: "Climbing",
-    text: "The climbing activity is part of Day 1. Detailed instructions will be confirmed closer to the activity.",
+    text: "Detailed instructions will be confirmed closer to the activity.",
   },
   {
     title: "Rafting",
@@ -99,7 +98,7 @@ const expenses = [
   },
   {
     title: "Other expenses",
-    text: "If you pay transfers in Sweden with your own credit card, report the expense in PE Accounting. In the description, write what type of receipt it is and the names of everyone involved.",
+    text: "If you pay transfers in Sweden with your own credit card, report the expense in Kleer. In the description, write what type of receipt it is and the names of everyone involved.",
   },
   {
     title: "Transfer home",
@@ -197,7 +196,7 @@ export default function Home() {
             <p>
               We will stay in shared apartments at Brunkulla, travel up by night
               train, spend our days in conference sessions and activities, and
-              travel home on Friday.
+              travel home on Friday by flights.
             </p>
           </div>
         </div>
