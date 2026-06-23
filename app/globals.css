@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f7f4ed;
-  --foreground: #15211b;
-  --pine: #123c32;
-  --pine-deep: #0f2d27;
-  --pine-soft: #dbe8df;
-  --snow: #fffdf8;
-  --mist: #e8eef0;
-  --amber: #c97a31;
-  --amber-soft: #f2d9bd;
-  --ink-muted: #59635d;
-  --line: rgba(21, 33, 27, 0.16);
+  --background: #faf5f0;
+  --foreground: #283c55;
+  --pine: #283c55;
+  --pine-deep: #283c55;
+  --pine-soft: #bedce1;
+  --snow: #ffffff;
+  --mist: #bedce1;
+  --amber: #283c55;
+  --amber-soft: #bedce1;
+  --ink-muted: rgba(40, 60, 85, 0.72);
+  --line: rgba(40, 60, 85, 0.18);
 }
 
 @theme inline {
@@ -43,7 +43,7 @@ a {
 
 .siteHeader {
   align-items: center;
-  background: rgba(247, 244, 237, 0.9);
+  background: rgba(250, 245, 240, 0.92);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
   display: flex;
@@ -84,7 +84,7 @@ a {
 
 .navLinks a {
   border-radius: 8px;
-  color: #2e3d35;
+  color: var(--foreground);
   font-size: 0.94rem;
   font-weight: 700;
   padding: 10px 12px;
@@ -124,8 +124,8 @@ a {
 
 .heroShade {
   background:
-    linear-gradient(90deg, rgba(13, 24, 21, 0.84) 0%, rgba(13, 24, 21, 0.67) 42%, rgba(13, 24, 21, 0.16) 82%),
-    linear-gradient(0deg, rgba(13, 24, 21, 0.44), rgba(13, 24, 21, 0.05) 52%);
+    linear-gradient(90deg, rgba(40, 60, 85, 0.9) 0%, rgba(40, 60, 85, 0.72) 42%, rgba(40, 60, 85, 0.18) 82%),
+    linear-gradient(0deg, rgba(40, 60, 85, 0.46), rgba(40, 60, 85, 0.05) 52%);
   z-index: -1;
 }
 
@@ -164,7 +164,7 @@ a {
 }
 
 .heroLead {
-  color: rgba(255, 253, 248, 0.88);
+  color: rgba(255, 255, 255, 0.88);
   font-size: 1.28rem;
   line-height: 1.65;
   margin: 0;
@@ -191,23 +191,24 @@ a {
 
 .primaryButton {
   background: var(--amber);
-  color: #17100a;
+  color: var(--snow);
 }
 
 .primaryButton:hover,
 .primaryButton:focus-visible {
-  background: #e19a52;
+  background: var(--pine-soft);
+  color: var(--foreground);
   outline: none;
 }
 
 .secondaryButton {
-  border: 1px solid rgba(255, 253, 248, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.62);
   color: var(--snow);
 }
 
 .secondaryButton:hover,
 .secondaryButton:focus-visible {
-  background: rgba(255, 253, 248, 0.14);
+  background: rgba(255, 255, 255, 0.14);
   outline: none;
 }
 
@@ -250,7 +251,7 @@ a {
 
 .introCopy,
 .sectionLead {
-  color: #33443b;
+  color: rgba(40, 60, 85, 0.82);
   font-size: 1.1rem;
   line-height: 1.75;
 }
@@ -305,7 +306,7 @@ a {
 }
 
 .routeRow span {
-  color: #23382f;
+  color: var(--foreground);
   font-weight: 700;
   line-height: 1.35;
 }
@@ -333,7 +334,7 @@ a {
 
 .noteList li,
 .checkList li {
-  color: #2e4037;
+  color: rgba(40, 60, 85, 0.86);
   line-height: 1.55;
   padding-left: 22px;
   position: relative;
@@ -353,7 +354,7 @@ a {
 
 .lodgingSection,
 .practicalSection {
-  background: #e9eee8;
+  background: var(--pine-soft);
 }
 
 .lodgingPanel {
@@ -361,8 +362,8 @@ a {
 }
 
 .lodgingDetails {
-  background: rgba(255, 253, 248, 0.72);
-  color: #33443b;
+  background: rgba(255, 255, 255, 0.72);
+  color: rgba(40, 60, 85, 0.84);
   font-size: 1.08rem;
   line-height: 1.72;
 }
@@ -389,11 +390,11 @@ a {
 }
 
 .homeSection .sectionLead {
-  color: rgba(255, 253, 248, 0.76);
+  color: rgba(255, 255, 255, 0.76);
 }
 
 .homeSection .detailPanel {
-  background: rgba(255, 253, 248, 0.94);
+  background: rgba(255, 255, 255, 0.94);
   color: var(--foreground);
 }
 
@@ -403,7 +404,7 @@ a {
 
 .contactPanel {
   background:
-    linear-gradient(135deg, rgba(18, 60, 50, 0.94), rgba(40, 60, 85, 0.92)),
+    linear-gradient(135deg, rgba(40, 60, 85, 0.98), rgba(40, 60, 85, 0.9)),
     var(--pine);
   border-radius: 8px;
   color: var(--snow);
@@ -415,8 +416,8 @@ a {
 
 .contactPanel::after {
   background:
-    linear-gradient(135deg, transparent 50%, rgba(242, 217, 189, 0.9) 51%) bottom left / 74px 74px no-repeat,
-    linear-gradient(45deg, transparent 50%, rgba(201, 122, 49, 0.95) 51%) bottom right / 68px 68px no-repeat;
+    linear-gradient(135deg, transparent 50%, rgba(190, 220, 225, 0.92) 51%) bottom left / 74px 74px no-repeat,
+    linear-gradient(45deg, transparent 50%, rgba(255, 255, 255, 0.94) 51%) bottom right / 68px 68px no-repeat;
   bottom: 22px;
   content: "";
   height: 82px;
@@ -442,7 +443,7 @@ a {
 }
 
 .contactPanel p:last-child {
-  color: rgba(255, 253, 248, 0.82);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 1.18rem;
   font-weight: 700;
   line-height: 1.65;
@@ -473,14 +474,14 @@ a {
 }
 
 .dayPanel {
-  background: rgba(255, 253, 248, 0.08);
-  border: 1px solid rgba(255, 253, 248, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   overflow: hidden;
 }
 
 .dayHeader {
   align-items: baseline;
-  border-bottom: 1px solid rgba(255, 253, 248, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
   display: flex;
   gap: 10px;
   justify-content: space-between;
@@ -510,7 +511,7 @@ a {
 }
 
 .timeSlot + .timeSlot {
-  border-top: 1px solid rgba(255, 253, 248, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .timeSlot time {
@@ -525,7 +526,7 @@ a {
 }
 
 .timeSlot p {
-  color: rgba(255, 253, 248, 0.72);
+  color: rgba(255, 255, 255, 0.72);
   font-size: 0.95rem;
   line-height: 1.55;
   margin: 0;
@@ -559,7 +560,7 @@ a {
 }
 
 .packingPanel {
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(255, 255, 255, 0.72);
 }
 
 @media (max-width: 980px) {
@@ -595,8 +596,8 @@ a {
 
   .heroShade {
     background:
-      linear-gradient(90deg, rgba(13, 24, 21, 0.86), rgba(13, 24, 21, 0.36)),
-      linear-gradient(0deg, rgba(13, 24, 21, 0.42), rgba(13, 24, 21, 0.08));
+      linear-gradient(90deg, rgba(40, 60, 85, 0.9), rgba(40, 60, 85, 0.38)),
+      linear-gradient(0deg, rgba(40, 60, 85, 0.42), rgba(40, 60, 85, 0.08));
   }
 
   .introGrid,
