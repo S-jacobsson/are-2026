@@ -343,7 +343,7 @@ export default function Home() {
       <section className="contactSection" aria-label="Questions">
         <div className="sectionInner contactPanel">
           <p className="sectionKicker">Final checkpoint</p>
-          <h2>Questions, plot twists or packing doubts?</h2>
+          <h2>Questions or packing doubts?</h2>
           <p>Sandra Jacobsson is your go-to person if you have any questions.</p>
         </div>
       </section>
