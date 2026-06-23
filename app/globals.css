@@ -217,52 +217,14 @@ a {
   padding: 0 clamp(20px, 4vw, 40px);
 }
 
-.quickFacts {
-  background: var(--snow);
-  border-bottom: 1px solid var(--line);
-  border-top: 1px solid var(--line);
-}
-
-.factGrid {
-  display: grid;
-  gap: 1px;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding-bottom: 0;
-  padding-top: 0;
-}
-
-.fact {
-  background: var(--snow);
-  border-left: 1px solid var(--line);
-  min-height: 128px;
-  padding: 24px;
-}
-
-.fact:last-child {
-  border-right: 1px solid var(--line);
-}
-
-.fact strong {
-  display: block;
-  font-size: 1.55rem;
-  line-height: 1.15;
-  margin-bottom: 10px;
-}
-
-.fact span {
-  color: var(--ink-muted);
-  display: block;
-  font-size: 0.96rem;
-  line-height: 1.45;
-}
-
 .introSection,
 .travelSection,
 .lodgingSection,
 .programSection,
 .activitiesSection,
 .practicalSection,
-.homeSection {
+.homeSection,
+.contactSection {
   padding: clamp(72px, 10vw, 112px) 0;
 }
 
@@ -435,6 +397,61 @@ a {
   color: var(--foreground);
 }
 
+.contactSection {
+  background: var(--snow);
+}
+
+.contactPanel {
+  background:
+    linear-gradient(135deg, rgba(18, 60, 50, 0.94), rgba(40, 60, 85, 0.92)),
+    var(--pine);
+  border-radius: 8px;
+  color: var(--snow);
+  overflow: hidden;
+  padding-bottom: clamp(34px, 5vw, 54px);
+  padding-top: clamp(34px, 5vw, 54px);
+  position: relative;
+}
+
+.contactPanel::after {
+  background:
+    linear-gradient(135deg, transparent 50%, rgba(242, 217, 189, 0.9) 51%) bottom left / 74px 74px no-repeat,
+    linear-gradient(45deg, transparent 50%, rgba(201, 122, 49, 0.95) 51%) bottom right / 68px 68px no-repeat;
+  bottom: 22px;
+  content: "";
+  height: 82px;
+  opacity: 0.92;
+  position: absolute;
+  right: 28px;
+  width: 148px;
+}
+
+.contactPanel .sectionKicker {
+  color: var(--amber-soft);
+}
+
+.contactPanel h2 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.04;
+  margin: 0;
+  max-width: 760px;
+  position: relative;
+  z-index: 1;
+}
+
+.contactPanel p:last-child {
+  color: rgba(255, 253, 248, 0.82);
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.65;
+  margin: 16px 0 0;
+  max-width: 720px;
+  position: relative;
+  z-index: 1;
+}
+
 .sectionHeading {
   align-items: end;
   display: flex;
@@ -582,7 +599,6 @@ a {
       linear-gradient(0deg, rgba(13, 24, 21, 0.42), rgba(13, 24, 21, 0.08));
   }
 
-  .factGrid,
   .introGrid,
   .twoColumn,
   .lodgingPanel,
@@ -592,19 +608,13 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .fact {
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    min-height: auto;
-  }
-
-  .fact:last-child {
-    border-right: 0;
-  }
-
   .sectionHeading {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .contactPanel h2 {
+    font-size: 2.65rem;
   }
 }
 
@@ -634,6 +644,15 @@ a {
   .introCopy,
   .sectionLead {
     font-size: 1rem;
+  }
+
+  .contactPanel::after {
+    opacity: 0.35;
+    right: 16px;
+  }
+
+  .contactPanel h2 {
+    font-size: 2.25rem;
   }
 
   .primaryButton,

@@ -1,12 +1,5 @@
 import Image from "next/image";
 
-const quickFacts = [
-  { value: "Sept 7-11", label: "Yearly conference in Åre" },
-  { value: "Night train", label: "Stockholm to Åre, 22:40-07:59" },
-  { value: "Brunkulla", label: "Apartments at Årevägen 150" },
-  { value: "Sandra", label: "Reach out with questions" },
-];
-
 const travelToAre = [
   { route: "Gothenburg - Stockholm Station", time: "18:11-21:43" },
   { route: "Örebro - Stockholm", time: "TBA" },
@@ -177,17 +170,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="quickFacts" aria-label="Quick facts">
-        <div className="sectionInner factGrid">
-          {quickFacts.map((item) => (
-            <article className="fact" key={item.value}>
-              <strong>{item.value}</strong>
-              <span>{item.label}</span>
-            </article>
-          ))}
-        </div>
-      </section>
-
       <section className="introSection">
         <div className="sectionInner introGrid">
           <div>
@@ -355,6 +337,14 @@ export default function Home() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section className="contactSection" aria-label="Questions">
+        <div className="sectionInner contactPanel">
+          <p className="sectionKicker">Final checkpoint</p>
+          <h2>Questions, plot twists or packing doubts?</h2>
+          <p>Sandra Jacobsson is your go-to person if you have any questions.</p>
         </div>
       </section>
     </main>
